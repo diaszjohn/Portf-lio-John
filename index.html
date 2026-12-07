@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Dias | Soluções Digitais</title>
+  <meta name="description" content="Sistemas web, cardápios digitais sem taxas, vitrines com controle de estoque e sites profissionais sob medida." />
+
+  <!-- Open Graph (Prévia ao compartilhar no WhatsApp e Instagram) -->
+  <meta property="og:title" content="John Dias | Soluções Digitais" />
+  <meta property="og:description" content="Sistemas web, cardápios digitais e sites profissionais para fazer o seu negócio vender mais." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (Monograma JD) -->
+  <link rel="icon" type="image/png" href="img/logo.png" />
+
+  <!-- Fontes Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="#inicio" class="brand">
+        <img src="img/logo.png" alt="Logo JD" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <span class="brand-fallback" style="display:none;">JD</span>
+        <div class="brand-divider"></div>
+        <div class="brand-text">
+          <strong>John Dias</strong>
+          <span>soluções digitais</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#sobre" class="nav-link">Sobre mim</a>
+        <button type="button" class="btn-nav btn-open-triage">Orçamento</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. PÁGINA INICIAL (HERO) -->
+  <section id="inicio" class="hero">
+    <div class="hero-glow"></div>
+    <div class="container hero-content">
+      <h1>
+        Soluções digitais para o seu negócio <span class="text-purple">vender mais</span> e organizar processos.
+      </h1>
+      <p class="hero-subtitle">
+        Cardápios digitais sem taxas de aplicativos, vitrines com controle de estoque e sites profissionais prontos para rodar rápido no celular do seu cliente.
+      </p>
+
+      <!-- 3 Pilares -->
+      <div class="pillars">
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <span>Rápido e Leve</span>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          </div>
+          <span>100% Celular</span>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <span>Foco em Lucro</span>
+        </div>
+      </div>
+
+      <!-- Ações Principais -->
+      <div class="hero-actions">
+        <button type="button" class="btn btn-primary btn-open-triage">Solicitar Orçamento</button>
+        <a href="#projetos" class="btn btn-outline-light">Ver Projetos na Prática</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PROJETOS (O QUE ESPERAR - VÍDEO NO HOVER / TOQUE) -->
+  <section id="projetos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-light">O que eu desenvolvo</span>
+        <h2>Projetos e Soluções Prontas</h2>
+        <p>Passe o mouse (ou toque na tela no celular) para ver os sistemas funcionando na prática.</p>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- PROJETO 1: DELIVERY (MORAIS & MASSA) -->
+        <article class="project-row">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="step-num">01. DELIVERY & ALIMENTAÇÃO</span>
+              <span class="tag-ready">Base Pronta • Entrega Rápida</span>
+            </div>
+            <h3>Cardápio digital sem taxa por pedido</h3>
+            <p>
+              Case: <strong>Morais & Massa</strong>. Feito para a Morais & Massa. Em vez de perder margem pagando comissão para aplicativo de entrega, você manda o seu próprio link. O cliente escolhe os sabores, calcula a entrega do bairro e o pedido já chega prontinho no seu WhatsApp.
+            </p>
+            <div class="project-actions">
+              <button type="button" class="btn btn-dark btn-zoom" data-img="img/moraismassa.jpg" data-video="img/moraismassa.mp4" data-title="Cardápio Digital — Morais & Massa">
+                Ampliar Tela
+              </button>
+              <button type="button" class="btn btn-outline-purple btn-open-triage" data-goal="Vender produtos / Delivery">
+                Quero um igual
+              </button>
+            </div>
+          </div>
+
+          <div class="project-mockup" data-img="img/moraismassa.jpg" data-video="img/moraismassa.mp4" data-title="Cardápio Digital — Morais & Massa">
+            <div class="mockup-bar">
+              <span></span><span></span><span></span>
+              <small>moraismassa.com.br</small>
+            </div>
+            <div class="mockup-screen">
+              <img src="img/moraismassa.jpg" alt="Preview Morais & Massa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="mockup-placeholder" style="display:none;">
+                <strong>Print: Morais & Massa</strong>
+                <span>Salve em img/moraismassa.jpg</span>
+              </div>
+              <video class="mockup-video" muted loop playsinline preload="metadata">
+                <source src="img/moraismassa.mp4" type="video/mp4" />
+              </video>
+              <div class="media-badge">
+                <span class="badge-desktop">▶ Passe o mouse para ver</span>
+                <span class="badge-mobile">▶ Toque para reproduzir</span>
+                <span class="badge-playing">❚❚ Rodando demo</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJETO 2: LOJAS & ESTOQUE (LAGUNNA BOUTIQUE) -->
+        <article class="project-row reverse">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="step-num">02. LOJAS & VAREJO</span>
+              <span class="tag-ready">Base Pronta • Entrega Rápida</span>
+            </div>
+            <h3>Vitrine online com estoque atualizado</h3>
+            <p>
+              Case: <strong>Lagunna Boutique</strong>. Desenvolvido para a Lagunna Boutique. Chega de responder vinte vezes no direct "ainda tem tamanho M?". O cliente entra pelo link da bio, vê o que realmente está disponível e já reserva a peça. Você mesmo atualiza preços e fotos pelo painel.
+            </p>
+            <div class="project-actions">
+              <button type="button" class="btn btn-dark btn-zoom" data-img="img/lagunna.jpg" data-video="img/lagunna.mp4" data-title="Vitrine & Estoque — Lagunna Boutique">
+                Ampliar Tela
+              </button>
+              <button type="button" class="btn btn-outline-purple btn-open-triage" data-goal="Vitrine & Controle de Estoque">
+                Quero um igual
+              </button>
+            </div>
+          </div>
+
+          <div class="project-mockup" data-img="img/lagunna.jpg" data-video="img/lagunna.mp4" data-title="Vitrine & Estoque — Lagunna Boutique">
+            <div class="mockup-bar">
+              <span></span><span></span><span></span>
+              <small>lagunnaboutique.app</small>
+            </div>
+            <div class="mockup-screen">
+              <img src="img/lagunna.jpg" alt="Preview Lagunna Boutique" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="mockup-placeholder" style="display:none;">
+                <strong>Print: Lagunna Boutique</strong>
+                <span>Salve em img/lagunna.jpg</span>
+              </div>
+              <video class="mockup-video" muted loop playsinline preload="metadata">
+                <source src="img/lagunna.mp4" type="video/mp4" />
+              </video>
+              <div class="media-badge">
+                <span class="badge-desktop">▶ Passe o mouse para ver</span>
+                <span class="badge-mobile">▶ Toque para reproduzir</span>
+                <span class="badge-playing">❚❚ Rodando demo</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJETO 3: KANBAN / GESTÃO (CYBOARD) -->
+        <article class="project-row">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="step-num">03. PRODUTIVIDADE & GESTÃO</span>
+              <span class="tag-custom">Sistema Sob Medida</span>
+            </div>
+            <h3>Painel de tarefas e controle de prazos</h3>
+            <p>
+              Case: <strong>Cyboard Workspace</strong>. Sistema próprio (Cyboard) criado para tirar demandas da cabeça e das planilhas bagunçadas. Separa o que está pendente, o que está rodando e o que tem urgência por cor, com calendário integrado para acompanhar tudo numa tela só.
+            </p>
+            <div class="project-actions">
+              <button type="button" class="btn btn-dark btn-zoom" data-img="img/kanban.jpg" data-video="img/kanban.mp4" data-title="Gestão Kanban — Cyboard">
+                Ampliar Tela
+              </button>
+              <button type="button" class="btn btn-outline-purple btn-open-triage" data-goal="Sistema Personalizado / Organização">
+                Quero um igual
+              </button>
+            </div>
+          </div>
+
+          <div class="project-mockup" data-img="img/kanban.jpg" data-video="img/kanban.mp4" data-title="Gestão Kanban — Cyboard">
+            <div class="mockup-bar">
+              <span></span><span></span><span></span>
+              <small>cyboard.workspace.app</small>
+            </div>
+            <div class="mockup-screen">
+              <img src="img/kanban.jpg" alt="Preview Cyboard Kanban" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="mockup-placeholder" style="display:none;">
+                <strong>Print: Cyboard Kanban</strong>
+                <span>Salve em img/kanban.jpg</span>
+              </div>
+              <video class="mockup-video" muted loop playsinline preload="metadata">
+                <source src="img/kanban.mp4" type="video/mp4" />
+              </video>
+              <div class="media-badge">
+                <span class="badge-desktop">▶ Passe o mouse para ver</span>
+                <span class="badge-mobile">▶ Toque para reproduzir</span>
+                <span class="badge-playing">❚❚ Rodando demo</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJETO 4: INSTITUCIONAL (FUTURE ENERGY PLUS) -->
+        <article class="project-row reverse">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="step-num">04. EMPRESAS & SERVIÇOS</span>
+              <span class="tag-ready">Base Pronta • Entrega Rápida</span>
+            </div>
+            <h3>Site comercial para fechar orçamentos</h3>
+            <p>
+              Case: <strong>Future Energy Plus</strong>. Criado para a Future Energy Plus. Quando um cliente pesquisa sua empresa no Google ou clica num anúncio, precisa confiar no seu trabalho rápido. Mostra obras entregues, números reais e leva o interessado direto para o atendimento comercial.
+            <div class="project-actions">
+              <button type="button" class="btn btn-dark btn-zoom" data-img="img/future.jpg" data-video="img/future.mp4" data-title="Site Institucional — Future Energy Plus">
+                Ampliar Tela
+              </button>
+              <button type="button" class="btn btn-outline-purple btn-open-triage" data-goal="Apresentação de Empresa / Serviços">
+                Quero um igual
+              </button>
+            </div>
+          </div>
+
+          <div class="project-mockup" data-img="img/future.jpg" data-video="img/future.mp4" data-title="Site Institucional — Future Energy Plus">
+            <div class="mockup-bar">
+              <span></span><span></span><span></span>
+              <small>futureenergyplus.com.br</small>
+            </div>
+            <div class="mockup-screen">
+              <img src="img/future.jpg" alt="Preview Future Energy Plus" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="mockup-placeholder" style="display:none;">
+                <strong>Print: Future Energy Plus</strong>
+                <span>Salve em img/future.jpg</span>
+              </div>
+              <video class="mockup-video" muted loop playsinline preload="metadata">
+                <source src="img/future.mp4" type="video/mp4" />
+              </video>
+              <div class="media-badge">
+                <span class="badge-desktop">▶ Passe o mouse para ver</span>
+                <span class="badge-mobile">▶ Toque para reproduzir</span>
+                <span class="badge-playing">❚❚ Rodando demo</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SOBRE MIM -->
+  <section id="sobre" class="section section-white">
+    <div class="container about-grid">
+      <div class="about-photo-wrap">
+        <img src="img/minha-foto.jpg" alt="John Alison Dias" class="about-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="about-photo-placeholder" style="display:none;">
+          <span>Sua Foto Aqui</span>
+          <small>img/minha-foto.jpg</small>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="badge-light">Sobre mim</span>
+        <h2>Olá, sou John Alison Dias</h2>
+        <p>
+          Curso Gestão da Tecnologia da Informação e desenvolvo sites e sistemas web na prática. Meu trabalho é resolver problemas simples do comércio local: parar de perder venda no WhatsApp, organizar estoque ou dar uma cara profissional para quem ainda só tem perfil no Instagram.
+        </p>
+        <p>
+          Você trata direto comigo do começo ao fim, acompanha o visual antes de ir pro ar e não fica na mão depois que o site é entregue.
+        </p>
+        <ul class="about-checks">
+          <li>Atendimento direto com o desenvolvedor</li>
+          <li>Projetos adaptados à identidade visual da sua marca</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FAQ + CHAMADA FINAL + RODAPÉ -->
+  <section id="contato" class="section contact-section">
+    <div class="container contact-centered">
+      <div class="faq-header">
+        <span class="badge-dark">Dúvidas Frequentes</span>
+        <h2>Perguntas antes de fechar</h2>
+        <p class="faq-intro">Transparência total sobre prazos, funcionamento e investimento.</p>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion-item">
+          <button type="button" class="accordion-header">
+            <span>Preciso pagar mensalidade obrigatória?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Não. Para sites institucionais e cardápios simples, você paga apenas o desenvolvimento único e o sistema é seu (podendo rodar até em hospedagem gratuita). Caso queira suporte contínuo, atualizações frequentes ou banco de dados avançado, montamos um plano opcional acessível.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-header">
+            <span>Meu cliente precisa baixar algum aplicativo?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Não! Tudo roda direto no navegador do celular através de um link que você coloca na bio do Instagram e envia no WhatsApp. Zero barreira para o cliente comprar.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-header">
+            <span>Em quanto tempo o projeto fica pronto?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Projetos com base pronta (Cardápio Digital, Vitrine de Loja ou Site Institucional) ficam prontos entre 3 a 7 dias úteis após o envio das fotos e informações do seu negócio.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-header">
+            <span>Consigo alterar preços e produtos sozinho depois?</span>
+            <span class="acc-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <p>Sim. Nos sistemas de catálogo e estoque, entrego um painel administrativo simples onde você mesmo adiciona, edita ou pausa itens pelo celular ou computador.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA FINAL QUE ABRE O POP-UP DO FORMULÁRIO -->
+      <div class="final-cta-box">
+        <h3>Pronto para tirar o projeto do seu negócio do papel?</h3>
+        <p>Responda 3 perguntas rápidas e já abra o WhatsApp com seu orçamento estruturado.</p>
+        <button type="button" class="btn-whatsapp-cta btn-open-triage">
+          Solicitar Orçamento via WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>John Dias</strong> | Soluções Digitais
+      </div>
+      <p>Desenvolvimento Web • Cardápios Digitais • Sistemas Sob Medida</p>
+      <small>© 2026 John Alison Silva Dias. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: FORMULÁRIO DE TRIAGEM (SÓ APARECE AO CLICAR EM SOLICITAR ORÇAMENTO) -->
+  <div id="triageModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-triage-dialog">
+      <div class="modal-top">
+        <strong>Inicie seu orçamento</strong>
+        <button type="button" class="modal-close close-triage" aria-label="Fechar">&times;</button>
+      </div>
+      <div class="triage-modal-body">
+        <p class="triage-subtitle">Preencha os 3 passos abaixo para já abrir o WhatsApp com tudo organizado.</p>
+
+        <form id="triageForm">
+          <!-- Passo 1 -->
+          <div class="form-group">
+            <label for="clientName">1. Seu nome ou nome do negócio</label>
+            <input type="text" id="clientName" placeholder="Ex: João — Pizzaria Central" required />
+          </div>
+
+          <!-- Passo 2 -->
+          <div class="form-group">
+            <label>2. O que você precisa hoje?</label>
+            <div class="option-grid" id="goalOptions">
+              <button type="button" class="option-btn active" data-value="Vender produtos / Delivery">
+                Vender produtos / Delivery
+              </button>
+              <button type="button" class="option-btn" data-value="Vitrine & Controle de Estoque">
+                Vitrine & Controle de Estoque
+              </button>
+              <button type="button" class="option-btn" data-value="Apresentação de Empresa / Serviços">
+                Apresentação de Empresa
+              </button>
+              <button type="button" class="option-btn" data-value="Sistema Personalizado / Organização">
+                Sistema / Organização (Kanban)
+              </button>
+              <button type="button" class="option-btn" data-value="Projeto Pessoal / Outro">
+                Projeto Pessoal / Outro
+              </button>
+            </div>
+          </div>
+
+          <!-- Passo 3 -->
+          <div class="form-group">
+            <label>3. Como está o seu negócio hoje?</label>
+            <div class="option-list" id="stageOptions">
+              <button type="button" class="option-btn active" data-value="Estou começando do zero">
+                Estou começando do zero
+              </button>
+              <button type="button" class="option-btn" data-value="Já vendo no Instagram/WhatsApp e quero profissionalizar">
+                Já vendo no Instagram/WhatsApp e quero profissionalizar
+              </button>
+              <button type="button" class="option-btn" data-value="Já tenho site/sistema e quero melhorar">
+                Já tenho site/sistema e quero melhorar
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-whatsapp-submit">
+            Enviar detalhes no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: LIGHTBOX PARA AMPLIAR PRINTS / VÍDEOS -->
+  <div id="imageModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <strong id="modalTitle">Visualização do Sistema</strong>
+        <button type="button" id="closeModal" class="modal-close" aria-label="Fechar">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="Print ampliado do projeto" />
+        <video id="modalVideo" controls autoplay loop muted playsinline style="display:none;"></video>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
